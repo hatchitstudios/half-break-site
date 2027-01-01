@@ -1,11 +1,90 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Half Break · Half Break</title><meta name="description" content="Call the play. Commit the defender. Send your winger down the line.">
-<link rel="icon" href="assets/icon.png"><link rel="stylesheet" href="site.css"></head>
-<body><header><a class="logo" href="index.html"><img alt="" src="assets/icon.png" width="46" height="46">HALF BREAK</a><nav aria-label="Site"><a href="index.html" aria-current="page">Game</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav></header>
-<main><section class="hero"><div class="kicker">Hatchit Studios &nbsp; / &nbsp; Rugby league for iPhone</div><h1>Half Break</h1><p>Call the play. Commit the defender. Send your winger down the line.</p></section>
-<img class="scene" src="assets/cover.webp" alt="Two defenders wrapping up a runner in a Half Break match">
-<div class="grid"><section><div class="kicker">Free play</div><h2>Take on Ridge Forge</h2><p>Play as Estuary Rush in Quick matches on Club or Pro. Practise your kicks, watch replays and play the first two rounds of an Estuary season.</p></section>
-<section><div class="kicker">Premium · One purchase</div><h2>Build a finals side</h2><p>Pick any of eight clubs, set up longer matches, try Elite or coach from the sideline. Recruit players and develop your squad across full seasons.</p></section></div>
-<p class="footnote">Original clubs and players. No advertising or subscription. <a href="support.html">Get help with the game →</a></p></main>
-<footer>© 2027 Hatchit Studios Pty Ltd <a href="mailto:support@hatchitstudios.com">support@hatchitstudios.com</a></footer></body></html>
+<title>Half Break | Rugby League for iPhone</title><meta name="description" content="Call the play. Build your club. Explore Half Break for iPhone, from Quick matches and tackle replays to recruitment and season finals."><meta name="theme-color" content="#061827">
+<meta property="og:title" content="Half Break | Rugby League for iPhone"><meta property="og:description" content="Call the play. Build your club. Explore Half Break for iPhone, from Quick matches and tackle replays to recruitment and season finals."><meta property="og:image" content="https://hatchitstudios.github.io/half-break-site/assets/cover.webp">
+<link rel="icon" href="assets/icon.png"><link rel="preload" as="font" crossorigin type="font/ttf" href="assets/BarlowCondensed_700Bold_Italic.ttf"><link rel="stylesheet" href="site.css?v=2"></head>
+<body><header><div class="container top"><a class="brand" href="index.html"><img src="assets/icon.png" alt="" width="42" height="42">HALF&nbsp;<span>BREAK</span></a><nav aria-label="Main"><a href="index.html#game">Gameplay</a><a href="index.html#clubs">Clubs</a><a href="index.html#premium">Premium</a><a class="help" href="support.html">Support</a></nav></div></header>
+<main>
+<section class="stage"><div class="cut"><video id="play" muted playsinline preload="none" poster="assets/cover.webp" aria-label="Game replay of Estuary Rush stopping a Ridge Forge runner"><source src="assets/contact.mp4" type="video/mp4"></video></div>
+<div class="container intro"><div class="strap"><i></i> Rugby league &nbsp; / &nbsp; iPhone</div>
+<h1>Half <span>Break</span></h1><h2>Call the play. Build your club.</h2>
+<p>Take the ball to the line, put your winger into space and lead your club to the finals.</p>
+<div class="actions"><button class="cta" id="watch"><span id="symbol">▶</span> <span id="caption">Play tackle replay</span></button><a href="#game">See gameplay ↓</a></div></div>
+<div class="broadcast"><strong>HB <em>REPLAY</em></strong> <span>EST &nbsp; v &nbsp; RID</span> <span>Delta Park</span></div>
+<div class="clock"></div></section>
+<div class="band"><div class="container counts"><div><strong>8</strong> Fictional clubs</div><div><strong>3</strong> Difficulty levels</div><div><strong>4</strong> Match lengths</div><div><strong>1</strong> Permanent unlock</div></div></div>
+<section class="container chunk" id="game"><div class="strap"><i></i> Inside the game</div><h2>From the kick-off <span>to the club office</span></h2>
+<div class="gallery"><div class="screen"><button id="zoom" aria-label="Enlarge game screenshot"><img id="shot" width="1480" height="681" src="assets/Break.webp" alt="Two Estuary players approach the last defender"><b aria-hidden="true">⤢</b></button>
+<div class="explain" aria-live="polite"><div><div id="tag">Quick match</div><p id="desc">Draw the fullback. Back your pace or put the winger away with a pass.</p></div>
+<div class="arrows"><button id="prev" aria-label="Previous screenshot">←</button><button id="next" aria-label="Next screenshot">→</button></div></div></div>
+<div class="picks"><button class="pick" aria-pressed="true" data-image="assets/Break.webp" data-title="Find the gap" data-alt="Two Estuary players approach the last defender" data-copy="Draw the fullback. Back your pace or put the winger away with a pass." data-tag="Quick match"><span>01</span>Find the gap</button><button class="pick" aria-pressed="false" data-image="assets/Contact.webp" data-title="Feel the contact" data-alt="Two defenders wrap the runner in a slow-motion replay" data-copy="Watch the second defender arrive. Scrub through the tackle from the Contact camera." data-tag="Director replay"><span>02</span>Feel the contact</button><button class="pick" aria-pressed="false" data-image="assets/Night.webp" data-title="Under the lights" data-alt="Estuary Rush and Ridge Forge line up for a night match" data-copy="Step into a night match at Delta Park with the HB Live broadcast introduction." data-tag="HB Live"><span>03</span>Under the lights</button><button class="pick" aria-pressed="false" data-image="assets/Season.webp" data-title="Chase the finals" data-alt="Season ladder and next fixture for Estuary Rush" data-copy="Start with two free rounds at Estuary Rush. Unlock Premium to play out the season and reach the top four." data-tag="Season preview"><span>04</span>Chase the finals</button><button class="pick" aria-pressed="false" data-image="assets/Recruit.webp" data-title="Sign your next star" data-alt="Club office scouting a potential recruit" data-copy="Scout a recruit, compare his strengths and make an offer that fits your salary cap." data-tag="Club office"><span>05</span>Sign your next star</button><button class="pick" aria-pressed="false" data-image="assets/Develop.webp" data-title="Build a playmaker" data-alt="Club office player development screen with training choices" data-copy="Spend a training session on playmaking, passing or kicking. Give your squad a new way to win." data-tag="Player training"><span>06</span>Build a playmaker</button></div></div>
+<dialog aria-label="Gameplay screenshot"><button id="closeShot" aria-label="Close screenshot">×</button><img id="big" alt=""></dialog>
+</section>
+<section class="sides" id="clubs"><div class="container clubgrid"><div class="details">
+<div class="strap"><i></i> Meet the eight</div><h2>Pick your <span>club</span></h2><p>Start free with Estuary Rush. Select a jersey to see how each club plays.</p>
+<div class="teams"><button class="team" data-id="2" aria-label="Estuary Rush" aria-pressed="true" data-name="Estuary Rush" data-player="DUKE &nbsp; / &nbsp; #8   /   Prop" data-line="Slide across in defence and cover the edges. Keep an eye on the straight runner."><svg viewBox="0 0 68 64" aria-hidden="true" class="strip">
+ <defs><clipPath id="jerseymenu2"><path d="M24 4L10 9 1 25 14 31 17 25 16 60Q34 63 52 60L51 25 54 31 67 25 58 9 44 4Q34 15 24 4Z"></path></clipPath></defs>
+ <g clip-path="url(#jerseymenu2)"><path fill="#ffdd9f" d="M0 0H68V64H0Z"></path>
+ <path fill="none" stroke="#642356" stroke-width="15" d="M9 6L16 27M59 6L52 27"></path>
+ <path fill="#02132444" d="M11 10L21 27 24 61H14L17 26ZM57 10L47 27 44 61H54L51 26Z"></path>
+ <path d="M2 23L15 29M53 29L66 23M16 57H52" stroke="#ffdfa3" stroke-width="2"></path>
+ <path fill="#092139" stroke="#fff" d="M39 16H45V21L42 23L39 21Z"></path>
+ <path fill="none" stroke="#521842" stroke-width="4" d="M23 4Q34 19 45 4"></path></g></svg>EST</button><button class="team" data-id="1" aria-label="Ridge Forge" aria-pressed="false" data-name="Ridge Forge" data-player="ROSS &nbsp; / &nbsp; #14   /   Utility" data-line="Rush the outside backs and close down the pass. Watch for kicks in behind."><svg viewBox="0 0 68 64" aria-hidden="true" class="strip">
+ <defs><clipPath id="jerseymenu1"><path d="M24 4L10 9 1 25 14 31 17 25 16 60Q34 63 52 60L51 25 54 31 67 25 58 9 44 4Q34 15 24 4Z"></path></clipPath></defs>
+ <g clip-path="url(#jerseymenu1)"><path fill="#ff6416" d="M0 0H68V64H0Z"></path>
+ <path fill="none" stroke="#112640" stroke-width="10" d="M12 26H56"></path>
+ <path fill="#02132444" d="M11 10L21 27 24 61H14L17 26ZM57 10L47 27 44 61H54L51 26Z"></path>
+ <path d="M2 23L15 29M53 29L66 23M16 57H52" stroke="#ffcd6e" stroke-width="2"></path>
+ <path fill="#092139" stroke="#fff" d="M39 16H45V21L42 23L39 21Z"></path>
+ <path fill="none" stroke="#131f37" stroke-width="4" d="M23 4Q34 19 45 4"></path></g></svg>RID</button><button class="team" data-id="0" aria-label="Bay Breakers" aria-pressed="false" data-name="Bay Breakers" data-player="PARK &nbsp; / &nbsp; #7   /   Halfback" data-line="Get the ball to your halfback early and put the fast wingers into space."><svg viewBox="0 0 68 64" aria-hidden="true" class="strip">
+ <defs><clipPath id="jerseymenu0"><path d="M24 4L10 9 1 25 14 31 17 25 16 60Q34 63 52 60L51 25 54 31 67 25 58 9 44 4Q34 15 24 4Z"></path></clipPath></defs>
+ <g clip-path="url(#jerseymenu0)"><path fill="#008893" d="M0 0H68V64H0Z"></path>
+ <path fill="none" stroke="#f5fff6" stroke-width="6" d="M14 21L34 31 54 21"></path>
+ <path fill="#02132444" d="M11 10L21 27 24 61H14L17 26ZM57 10L47 27 44 61H54L51 26Z"></path>
+ <path d="M2 23L15 29M53 29L66 23M16 57H52" stroke="#63ffdc" stroke-width="2"></path>
+ <path fill="#092139" stroke="#fff" d="M39 16H45V21L42 23L39 21Z"></path>
+ <path fill="none" stroke="#07243d" stroke-width="4" d="M23 4Q34 19 45 4"></path></g></svg>BAY</button><button class="team" data-id="3" aria-label="Granite Vale" aria-pressed="false" data-name="Granite Vale" data-player="WOLF &nbsp; / &nbsp; #1   /   Fullback" data-line="Use your powerful middles to carry through contact. Save their legs for the chase."><svg viewBox="0 0 68 64" aria-hidden="true" class="strip">
+ <defs><clipPath id="jerseymenu3"><path d="M24 4L10 9 1 25 14 31 17 25 16 60Q34 63 52 60L51 25 54 31 67 25 58 9 44 4Q34 15 24 4Z"></path></clipPath></defs>
+ <g clip-path="url(#jerseymenu3)"><path fill="#202331" d="M0 0H68V64H0Z"></path>
+ <path fill="none" stroke="#c2ff36" stroke-width="13" d="M10 15L34 5L58 15"></path>
+ <path fill="#02132444" d="M11 10L21 27 24 61H14L17 26ZM57 10L47 27 44 61H54L51 26Z"></path>
+ <path d="M2 23L15 29M53 29L66 23M16 57H52" stroke="#c2ff36" stroke-width="2"></path>
+ <path fill="#092139" stroke="#fff" d="M39 16H45V21L42 23L39 21Z"></path>
+ <path fill="none" stroke="#171d2c" stroke-width="4" d="M23 4Q34 19 45 4"></path></g></svg>GRA</button><button class="team" data-id="4" aria-label="Copper Plains" aria-pressed="false" data-name="Copper Plains" data-player="OAKS &nbsp; / &nbsp; #11   /   Second row" data-line="Keep your fullback deep to cover long kicks. Look out for the grubber."><svg viewBox="0 0 68 64" aria-hidden="true" class="strip">
+ <defs><clipPath id="jerseymenu4"><path d="M24 4L10 9 1 25 14 31 17 25 16 60Q34 63 52 60L51 25 54 31 67 25 58 9 44 4Q34 15 24 4Z"></path></clipPath></defs>
+ <g clip-path="url(#jerseymenu4)"><path fill="#ac194c" d="M0 0H68V64H0Z"></path>
+ <path fill="none" stroke="#fff1cb" stroke-width="5" d="M12 24H56M12 38H56"></path>
+ <path fill="#02132444" d="M11 10L21 27 24 61H14L17 26ZM57 10L47 27 44 61H54L51 26Z"></path>
+ <path d="M2 23L15 29M53 29L66 23M16 57H52" stroke="#ffb49c" stroke-width="2"></path>
+ <path fill="#092139" stroke="#fff" d="M39 16H45V21L42 23L39 21Z"></path>
+ <path fill="none" stroke="#4a132a" stroke-width="4" d="M23 4Q34 19 45 4"></path></g></svg>COP</button><button class="team" data-id="5" aria-label="North Sound" aria-pressed="false" data-name="North Sound" data-player="PEREZ &nbsp; / &nbsp; #15   /   Prop" data-line="Follow the ball carrier closely and turn an offload into a second chance."><svg viewBox="0 0 68 64" aria-hidden="true" class="strip">
+ <defs><clipPath id="jerseymenu5"><path d="M24 4L10 9 1 25 14 31 17 25 16 60Q34 63 52 60L51 25 54 31 67 25 58 9 44 4Q34 15 24 4Z"></path></clipPath></defs>
+ <g clip-path="url(#jerseymenu5)"><path fill="#8ad9ff" d="M0 0H68V64H0Z"></path>
+ <path fill="none" stroke="#0a2352" stroke-width="14" d="M10 16H58"></path>
+ <path fill="#02132444" d="M11 10L21 27 24 61H14L17 26ZM57 10L47 27 44 61H54L51 26Z"></path>
+ <path d="M2 23L15 29M53 29L66 23M16 57H52" stroke="#8ccdff" stroke-width="2"></path>
+ <path fill="#092139" stroke="#fff" d="M39 16H45V21L42 23L39 21Z"></path>
+ <path fill="none" stroke="#0a2352" stroke-width="4" d="M23 4Q34 19 45 4"></path></g></svg>NOR</button><button class="team" data-id="6" aria-label="Southern Headland" aria-pressed="false" data-name="Southern Headland" data-player="TONG &nbsp; / &nbsp; #2   /   Winger" data-line="Hold a tight goal line and make your opponent take the long way around."><svg viewBox="0 0 68 64" aria-hidden="true" class="strip">
+ <defs><clipPath id="jerseymenu6"><path d="M24 4L10 9 1 25 14 31 17 25 16 60Q34 63 52 60L51 25 54 31 67 25 58 9 44 4Q34 15 24 4Z"></path></clipPath></defs>
+ <g clip-path="url(#jerseymenu6)"><path fill="#583ae7" d="M0 0H68V64H0Z"></path>
+ <path fill="none" stroke="#faf5ff" stroke-width="2" d="M20 10L34 37L48 10"></path>
+ <path fill="#02132444" d="M11 10L21 27 24 61H14L17 26ZM57 10L47 27 44 61H54L51 26Z"></path>
+ <path d="M2 23L15 29M53 29L66 23M16 57H52" stroke="#c0acff" stroke-width="2"></path>
+ <path fill="#092139" stroke="#fff" d="M39 16H45V21L42 23L39 21Z"></path>
+ <path fill="none" stroke="#272153" stroke-width="4" d="M23 4Q34 19 45 4"></path></g></svg>STH</button><button class="team" data-id="7" aria-label="River Junction" aria-pressed="false" data-name="River Junction" data-player="BURNS &nbsp; / &nbsp; #13   /   Lock" data-line="Send your fastest chasers after the kick and close the gap before the return."><svg viewBox="0 0 68 64" aria-hidden="true" class="strip">
+ <defs><clipPath id="jerseymenu7"><path d="M24 4L10 9 1 25 14 31 17 25 16 60Q34 63 52 60L51 25 54 31 67 25 58 9 44 4Q34 15 24 4Z"></path></clipPath></defs>
+ <g clip-path="url(#jerseymenu7)"><path fill="#ffbd00" d="M0 0H68V64H0Z"></path>
+ <path fill="none" stroke="#302d39" stroke-width="19" d="M45 0L39 64"></path>
+ <path fill="#02132444" d="M11 10L21 27 24 61H14L17 26ZM57 10L47 27 44 61H54L51 26Z"></path>
+ <path d="M2 23L15 29M53 29L66 23M16 57H52" stroke="#ffcd30" stroke-width="2"></path>
+ <path fill="#092139" stroke="#fff" d="M39 16H45V21L42 23L39 21Z"></path>
+ <path fill="none" stroke="#302d39" stroke-width="4" d="M23 4Q34 19 45 4"></path></g></svg>RIV</button></div>
+<div aria-live="polite" class="scout"><h3 id="name">Estuary Rush</h3><p id="line">Slide across in defence and cover the edges. Keep an eye on the straight runner.</p></div></div>
+<figure><img loading="lazy" src="assets/club-2.webp" id="face" alt="Estuary Rush player"><figcaption id="player">Duke &nbsp; / &nbsp; #8 &nbsp; / &nbsp; Prop</figcaption></figure>
+</div></section>
+<section class="container chunk" id="premium"><div class="strap"><i></i> Free to start</div><h2>How far <span>will you go?</span></h2>
+<div class="offers"><article><small>Free</small><h3>Take on Ridge Forge</h3><p>Play as Estuary Rush in Quick matches with 90-second halves. Choose Club or Pro, practise your skills and replay the fixture as often as you like.</p><b>Includes your first two Estuary season rounds.</b></article>
+<article><small>Premium &nbsp; / &nbsp; One purchase</small><h3>Play the full season</h3><p>Choose any of the eight clubs. Set up your own fixtures, play longer matches and take on Elite. Switch to Coach, recruit players and chase the premiership.</p><b>Permanent access. No subscription.</b></article></div>
+<p class="note">Single-player &nbsp; · &nbsp; Offline matches &nbsp; · &nbsp; No ads &nbsp; · &nbsp; No game account</p></section>
+</main><script src="matchday.js" defer></script>
+<footer><div class="container bottom"><div>© 2027 Hatchit Studios Pty Ltd</div><nav aria-label="Help"><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav><a href="mailto:support@hatchitstudios.com">support@hatchitstudios.com</a></div></footer></body></html>
